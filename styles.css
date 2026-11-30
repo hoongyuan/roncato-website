@@ -222,3 +222,19 @@ footer.site{background:#eeeeee;color:#555}
 footer.site .legal{border-top-color:#dcdcdc}
 .logo b::after{background:#9a9a9a}
 .channel:hover{box-shadow:0 4px 14px #0000000f}
+
+/* careers */
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.job h3{margin-top:12px}
+.job-meta{display:flex;flex-wrap:wrap;gap:8px}
+.job-meta span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;background:var(--soft);border:1px solid var(--line);color:var(--ink)}
+.job .check{margin-top:16px;font-size:15px}
+@media (max-width:960px){.jobs{grid-template-columns:1fr}}
+
+/* careers */
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.job h3{margin-top:12px}
+.job-meta{display:flex;flex-wrap:wrap;gap:8px}
+.job-meta span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;background:var(--soft);border:1px solid var(--line);color:var(--ink)}
+.job .check{margin-top:16px;font-size:15px}
+@media (max-width:960px){.jobs{grid-template-columns:1fr}}
